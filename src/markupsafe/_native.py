@@ -1,14 +1,14 @@
 # Mapping of HTML-special characters to their entity replacements.
 # Ampersand must be first to avoid double-escaping entities produced
 # by later replacements.  Uses HTML5 standard named entities where
-# widely supported (&amp;, &gt;, &lt;, &quot;) and numeric references
-# for the single quote which has inconsistent named-entity support.
+# widely supported (&amp;, &gt;, &lt;) and numeric references
+# for quotes which have inconsistent named-entity support.
 _ESCAPE_MAP: dict[str, str] = {
     "&": "&amp;",
     ">": "&gt;",
     "<": "&lt;",
     "'": "&#39;",
-    '"': "&quot;",
+    '"': "&#34;",
 }
 
 # Numeric-only entities for strict XML or legacy HTML compatibility.
