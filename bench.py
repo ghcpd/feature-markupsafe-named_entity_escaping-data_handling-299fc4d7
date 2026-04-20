@@ -131,7 +131,7 @@ def validate_escape() -> bool:
     test_cases = [
         ("<strong>", "&lt;strong&gt;"),
         ("&", "&amp;"),
-        ('"hello"', "&quot;hello&quot;"),
+        ('"hello"', "&#34;hello&#34;"),
         ("'world'", "&#39;world&#39;"),
         ("plain text", "plain text"),
     ]
